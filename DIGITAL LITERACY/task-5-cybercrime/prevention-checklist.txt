@@ -1,0 +1,10 @@
+Prevention Checklist:
+1. Use strong and unique passwords for all accounts (mix of letters, numbers, symbols). 
+2.  Enable Two-Factor Authentication (2FA) on email, social media, and banking apps. 
+3.  Avoid clicking on suspicious links or downloading unknown attachments from emails or messages. 
+4.  Never share personal information like passwords, OTPs, or Aadhaar details online. 
+5.  Use only secure websites (https://) and avoid public Wi-Fi for sensitive activities. 
+6.  Never share your UPI PIN or OTP with anyone, even if they claim to be from a bank. 
+7.  Always verify the receiver’s name before sending money and do not accept unknown UPI collect requests. 
+8.  Report cyber fraud immediately on National Cyber Crime Portal (cybercrime.gov.in) or call Helpline 1930. 
+
